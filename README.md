@@ -1,5 +1,7 @@
 # TerminalDJ
 
+> **Guide & Preview:** [amarnl.github.io/guides/terminaldj.html](https://amarnl.github.io/guides/terminaldj.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** Working CLI (`v0.1.0`) — Pure Python 3 standard library
 
 Zero-cloud terminal ambient sound & retro mechanical-key soundboard generator. Synthesizes `rain`, `hum`, `lofi`, `click`, and `crt` 16-bit WAV audio procedurally.
